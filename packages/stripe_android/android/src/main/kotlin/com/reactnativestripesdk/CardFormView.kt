@@ -64,6 +64,8 @@ class CardFormView(
 
     cardFormViewBinding.cardMultilineWidget.postalCodeRequired = false
     cardFormViewBinding.postalCodeContainer.visibility = visibility
+    cardFormViewBinding.countryLayout.visibility = visibility
+    cardFormViewBinding.countryPostalDivider.visibility = visibility
   }
 
   fun setDefaultValues(defaults: ReadableMap?) {
